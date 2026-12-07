@@ -1,0 +1,12 @@
+{
+  "name": "free-agency-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "dev": "node scripts/serve.mjs",
+    "capture": "node scripts/capture.mjs"
+  }
+}

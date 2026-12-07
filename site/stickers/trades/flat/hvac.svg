@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="-6 -6 140 140" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="30" y="94" width="12" height="8" rx="2" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<rect x="78" y="94" width="12" height="8" rx="2" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<rect x="18" y="24" width="84" height="72" rx="12" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<circle cx="60" cy="60" r="26" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<ellipse cx="60" cy="48" rx="5.5" ry="10" transform="rotate(20 60 60)" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<ellipse cx="60" cy="48" rx="5.5" ry="10" transform="rotate(110 60 60)" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<ellipse cx="60" cy="48" rx="5.5" ry="10" transform="rotate(200 60 60)" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<ellipse cx="60" cy="48" rx="5.5" ry="10" transform="rotate(290 60 60)" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<circle cx="60" cy="60" r="5.5" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<path d="M26 34h10M84 34h10" fill="none" stroke="#F3F4F4" stroke-width="17"/>
+<rect x="30" y="94" width="12" height="8" rx="2" fill="#F3F4F4" stroke="#303030" stroke-width="5"/>
+<rect x="78" y="94" width="12" height="8" rx="2" fill="#F3F4F4" stroke="#303030" stroke-width="5"/>
+<rect x="18" y="24" width="84" height="72" rx="12" fill="#A6FF33" stroke="#303030" stroke-width="5"/>
+<circle cx="60" cy="60" r="26" fill="#F3F4F4" stroke="#303030" stroke-width="5"/>
+<ellipse cx="60" cy="48" rx="5.5" ry="10" transform="rotate(20 60 60)" fill="#303030" stroke="#303030" stroke-width="0"/>
+<ellipse cx="60" cy="48" rx="5.5" ry="10" transform="rotate(110 60 60)" fill="#303030" stroke="#303030" stroke-width="0"/>
+<ellipse cx="60" cy="48" rx="5.5" ry="10" transform="rotate(200 60 60)" fill="#303030" stroke="#303030" stroke-width="0"/>
+<ellipse cx="60" cy="48" rx="5.5" ry="10" transform="rotate(290 60 60)" fill="#303030" stroke="#303030" stroke-width="0"/>
+<circle cx="60" cy="60" r="5.5" fill="#A6FF33" stroke="#303030" stroke-width="5"/>
+<path d="M26 34h10M84 34h10" fill="none" stroke="#303030" stroke-width="5"/>
+</svg>

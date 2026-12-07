@@ -1,0 +1,11 @@
+:HL["/_next/static/immutable/chunks/3sgalikcks06x.css","style"]
+:HL["/_next/static/immutable/chunks/2vc_zhaieuvh8.css","style"]
+:HL["/_next/static/immutable/chunks/1aexy4092l7s8.css","style"]
+:HL["/_next/static/immutable/media/47fe1b7cd6e6ed85-s.p.1n2oi-d4a-xww.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/immutable/media/8e6fa89aa22d24ec-s.p.1bg6trwi21i5q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/immutable/media/a218039a3287bcfd-s.p.17e3l4txdrufi.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/immutable/media/brodaers_expanded_oblique-s.p.2_u8ei0juze2j.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/immutable/media/brodaers_expanded_regular-s.p.3p9z41_qor_k_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/immutable/media/e2334d715941921e-s.p.2g9xiodaln20i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/immutable/chunks/3x57j4h20itz8.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"slug","param":{"type":"d","key":"beat-google-ads-with-lead-aggregators","siblings":["about","api","author","blog","bri-skiffington","case-studies","cmo-service","feed","lets-talk","llms.txt","market-exclusivity","our-plays","pantheon-2026","preferred-partners","privacy-policy","security","software","terms-of-service","who-we-serve","wp-content","yelp","yelp-form"]},"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="-6 -6 140 140" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="10" y="50" width="100" height="12" rx="3" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<rect x="10" y="80" width="100" height="12" rx="3" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<path d="M20 36 31 22l11 14v68H20z" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<path d="M49 30 60 16l11 14v74H49z" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<path d="M78 36 89 22l11 14v68H78z" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<circle cx="31" cy="56" r="2.5" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<circle cx="60" cy="56" r="2.5" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<circle cx="89" cy="56" r="2.5" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<circle cx="31" cy="86" r="2.5" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<circle cx="60" cy="86" r="2.5" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<circle cx="89" cy="86" r="2.5" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<rect x="10" y="50" width="100" height="12" rx="3" fill="#F3F4F4" stroke="#303030" stroke-width="5"/>
+<rect x="10" y="80" width="100" height="12" rx="3" fill="#F3F4F4" stroke="#303030" stroke-width="5"/>
+<path d="M20 36 31 22l11 14v68H20z" fill="#A6FF33" stroke="#303030" stroke-width="5"/>
+<path d="M49 30 60 16l11 14v74H49z" fill="#A6FF33" stroke="#303030" stroke-width="5"/>
+<path d="M78 36 89 22l11 14v68H78z" fill="#A6FF33" stroke="#303030" stroke-width="5"/>
+<circle cx="31" cy="56" r="2.5" fill="#303030" stroke="#303030" stroke-width="0"/>
+<circle cx="60" cy="56" r="2.5" fill="#303030" stroke="#303030" stroke-width="0"/>
+<circle cx="89" cy="56" r="2.5" fill="#303030" stroke="#303030" stroke-width="0"/>
+<circle cx="31" cy="86" r="2.5" fill="#303030" stroke="#303030" stroke-width="0"/>
+<circle cx="60" cy="86" r="2.5" fill="#303030" stroke="#303030" stroke-width="0"/>
+<circle cx="89" cy="86" r="2.5" fill="#303030" stroke="#303030" stroke-width="0"/>
+</svg>

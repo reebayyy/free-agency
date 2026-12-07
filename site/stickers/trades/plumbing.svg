@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="-6 -6 140 140" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs><filter id="s" x="-20%" y="-20%" width="150%" height="150%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="6"/><feOffset dx="6" dy="6"/><feComponentTransfer><feFuncA type="linear" slope="0.2"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g filter="url(#s)">
+<rect x="14" y="44" width="12" height="34" rx="4" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<path d="M26 52h40a22 22 0 0 1 22 22v8H70v-6a6 6 0 0 0-6-6H26z" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<rect x="41" y="32" width="10" height="20" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<rect x="28" y="22" width="36" height="12" rx="6" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<path d="M79 90c5 7 8 11 8 14a8 8 0 0 1-16 0c0-3 3-7 8-14z" fill="#F3F4F4" stroke="#F3F4F4" stroke-width="17"/>
+<rect x="14" y="44" width="12" height="34" rx="4" fill="#F3F4F4" stroke="#303030" stroke-width="5"/>
+<path d="M26 52h40a22 22 0 0 1 22 22v8H70v-6a6 6 0 0 0-6-6H26z" fill="#A6FF33" stroke="#303030" stroke-width="5"/>
+<rect x="41" y="32" width="10" height="20" fill="#F3F4F4" stroke="#303030" stroke-width="5"/>
+<rect x="28" y="22" width="36" height="12" rx="6" fill="#F3F4F4" stroke="#303030" stroke-width="5"/>
+<path d="M79 90c5 7 8 11 8 14a8 8 0 0 1-16 0c0-3 3-7 8-14z" fill="#A6FF33" stroke="#303030" stroke-width="5"/>
+</g>
+</svg>

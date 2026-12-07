@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://freeagency.ai
+Sitemap: https://freeagency.ai/sitemap.xml
